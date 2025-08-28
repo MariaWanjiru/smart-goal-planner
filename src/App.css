@@ -1,7 +1,18 @@
+/* General App styling */
 .App {
+  font-family: Arial, sans-serif;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
   text-align: center;
 }
 
+h1 {
+  text-align: center;
+  color: #2c3e50;
+}
+
+/* App header/logo (optional) */
 .App-logo {
   height: 40vmin;
   pointer-events: none;
@@ -29,10 +40,154 @@
 }
 
 @keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* Overview styling */
+.overview {
+  background: #f8f9fa;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.overview h2 {
+  margin-bottom: 10px;
+}
+
+/* AddGoalForm styling */
+.add-goal-form {
+  background: #f0f8ff;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.add-goal-form h2 {
+  margin-bottom: 10px;
+}
+
+.add-goal-form input {
+  display: block;
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 8px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+.add-goal-form button {
+  padding: 10px 15px;
+  background-color: #3498db;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.add-goal-form button:hover {
+  background-color: #2980b9;
+}
+
+.error {
+  color: red;
+  font-size: 0.85em;
+  margin-top: -8px;
+  margin-bottom: 8px;
+}
+
+/* GoalList and GoalItem styling */
+.goal-list ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.goal-item {
+  background: #fff;
+  border: 1px solid #ddd;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  transition: box-shadow 0.2s;
+}
+
+.goal-item:hover {
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+.goal-item.completed {
+  border-left: 6px solid #2ecc71;
+}
+
+.goal-item.overdue {
+  border-left: 6px solid #e74c3c;
+}
+
+.goal-item.deadline-soon {
+  border-left: 6px solid #f39c12;
+}
+
+.progress-bar {
+  background-color: #eee;
+  border-radius: 4px;
+  height: 20px;
+  margin: 10px 0;
+  overflow: hidden;
+}
+
+.progress {
+  height: 100%;
+  background-color: #3498db;
+  width: 0;
+  border-radius: 4px;
+  transition: width 0.3s ease;
+}
+
+.deposit {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.deposit input {
+  flex: 1;
+  padding: 5px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+.deposit button {
+  padding: 5px 10px;
+  background-color: #2ecc71;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.deposit button:hover {
+  background-color: #27ae60;
+}
+
+button.delete {
+  padding: 5px 10px;
+  background-color: #e74c3c;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button.delete:hover {
+  background-color: #c0392b;
+}
+
+@media (max-width: 600px) {
+  .deposit {
+    flex-direction: column;
   }
-  to {
-    transform: rotate(360deg);
+  .deposit button {
+    width: 100%;
   }
 }
